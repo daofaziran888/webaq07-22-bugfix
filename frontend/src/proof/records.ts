@@ -49,3 +49,8 @@ export function markProof(id: string, status: Exclude<ProofStatus, '待校'>): v
   proof.status = status
   saveProofs(proofs)
 }
+
+// 仅供测试复位校样登记数据。
+export function resetProofs(): void {
+  localStorage.removeItem(KEY)
+}
